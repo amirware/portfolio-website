@@ -28,7 +28,7 @@ const projects = [
     topic: "Gold & coin trading platform",
     caption:
       "Live gold, coin and Tether prices with buy and sell quotes, on a landing page and a mobile app.",
-    topics: ["Next.js", "Bun", "Spring Boot", "Java"],
+    topics: ["Next.js", "Fullstack", "Spring Boot", "Java", "AI-assisted-development"],
     url: "https://parvazigold.ir",
     web: "/projects/parvazigold-web.webp",
     app: "/projects/parvazigold-app.webp",
