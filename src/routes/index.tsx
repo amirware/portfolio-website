@@ -18,7 +18,7 @@ const PERSON = {
     name: "Amirali Abbasi",
     jobTitle: "Java Software Engineer",
     url: "https://amiraliabbasi.ir",
-    sameAs: ["https://github.com/amiralicv", "https://www.linkedin.com/in/amirali-abbasi"],
+    sameAs: ["https://github.com/amirware", "https://www.linkedin.com/in/amirali-abbasi"],
     knowsAbout: ["Java", "Spring", "Springboot", "kotlin", "Fullstack", "PostgreSQL"],
 };
 
